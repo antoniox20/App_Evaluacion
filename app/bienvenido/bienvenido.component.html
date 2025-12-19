@@ -1,0 +1,31 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>
+      <ion-icon name="home-outline"></ion-icon>
+      Bienvenido
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div class="welcome-container">
+    <div class="welcome-image-container">
+      <img src="assets/img/EIE_ESCUDO.png" alt="Bienvenido" class="welcome-image"/>
+    </div>
+    <ion-button expand="full" shape="round" (click)="mostrarToken('basico')" color="secondary" class="start-button">
+      Básico
+    </ion-button>
+    <ion-button expand="full" shape="round" (click)="mostrarToken('intermedio')" color="secondary" class="start-button">
+      Intermedio
+    </ion-button>
+    <ion-button expand="full" shape="round" (click)="mostrarToken('avanzado')" color="secondary" class="start-button">
+      Avanzado
+    </ion-button>
+  </div>
+  <div class="decorative-elements">
+    <ion-icon name="book-outline" class="book icon"></ion-icon>
+    <ion-icon name="school-outline" class="school icon"></ion-icon>
+    <ion-icon name="globe-outline" class="globe icon"></ion-icon>
+    <ion-icon name="pencil-outline" class="pencil icon"></ion-icon>
+  </div>
+</ion-content>

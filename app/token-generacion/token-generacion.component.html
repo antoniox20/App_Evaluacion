@@ -1,0 +1,30 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Token de Examen</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div class="token-container">
+    <ion-icon name="key-outline" class="icono-key"></ion-icon>
+
+    <div class="token-info">
+      <h2>Tu token es:</h2>
+      <div class="token-display">{{ token }}</div>
+      <div class="timer-info">
+        <p>El token cambiara en:</p>
+        <div class="circle-container">
+          <div class="circle">
+            <div class="countdown-text">{{ countdown }}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Botón para cerrar sesión -->
+    <ion-button expand="block" shape="round" (click)="logout()" color="danger">
+      <ion-icon slot="start" name="exit-outline"></ion-icon>
+      Salir
+    </ion-button>
+  </div>
+</ion-content>

@@ -1,0 +1,34 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>
+      <ion-icon name="qr-code-outline"></ion-icon>
+      Código QR del Examen
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div class="qr-container">
+    <ion-card>
+      <ion-card-header>
+        <ion-card-title>
+          <ion-icon name="document-text-outline"></ion-icon>
+          Tu Código QR
+        </ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <div class="qr-code-container">
+          <img [src]="qrCodeDataUrl" alt="QR Code">
+        </div>
+      </ion-card-content>
+    </ion-card>
+    <div class="countdown-container">
+      <ion-icon name="time-outline" size="large"></ion-icon>
+      <div class="countdown-text">{{ countdown }}s</div>
+    </div>
+    <ion-button expand="block" shape="round" (click)="volver()" color="primary">
+      <ion-icon slot="start" name="arrow-back-outline"></ion-icon>
+      Volver
+    </ion-button>
+  </div>
+</ion-content>

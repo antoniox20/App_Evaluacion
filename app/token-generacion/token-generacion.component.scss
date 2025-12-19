@@ -1,0 +1,75 @@
+.token-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  text-align: center;
+  background-color: #007bff;
+}
+
+.icono-key {
+  font-size: 4rem;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.token-info {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 20px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  margin-bottom: 30px;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+.token-display {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: #2980b9;
+}
+
+.timer-info p {
+  margin: 10px 0;
+  font-size: 1rem;
+  color: #555555;
+}
+
+.circle-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.circle {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.countdown-text {
+  font-size: 2.5rem;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+ion-button {
+  --border-radius: 50px;
+  --padding-start: 20px;
+  --padding-end: 20px;
+  width: 80%;
+  max-width: 300px;
+  margin-top: 20px;
+}

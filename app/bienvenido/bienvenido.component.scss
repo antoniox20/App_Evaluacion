@@ -1,0 +1,162 @@
+/* Fondo claro con detalles */
+body {
+  background: linear-gradient(to bottom right, #034762, #66f3de);
+  font-family: 'Arial', sans-serif;
+}
+
+.welcome-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 20px;
+  background: #ffffffd3;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(5, 9, 212, 0.862);
+  position: relative;
+}
+
+.welcome-image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 20px;
+  animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.welcome-image {
+  max-width: 60%;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgb(0, 123, 255);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.welcome-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgb(0, 123, 255);
+}
+
+.start-button {
+  --background: linear-gradient(to right, #000000, #000000);
+  --background-activated: #000000;
+  --background-focused: #020202;
+  --background-hover: linear-gradient(to right, #000000, #020202);
+  --color: #08f7ff;
+  font-size: 18px;
+  padding: 10px 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: background 0.3s ease, transform 0.3s ease;
+  animation: bounce 2s infinite;
+}
+
+.start-button:hover {
+  transform: translateY(-3px);
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(-5px);
+  }
+}
+
+ion-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: #040404;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.799);
+}
+
+ion-icon {
+  margin-right: 10px;
+  color: #000000;
+  animation: iconPulse 2s infinite;
+}
+
+@keyframes iconPulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.decorative-elements {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.icon {
+  position: absolute;
+  color: rgba(0, 0, 0, 0.863);
+  font-size: 40px;
+  animation: float 6s ease-in-out infinite;
+}
+
+.book {
+  top: 10%;
+  left: 10%;
+}
+
+.school {
+  top: 20%;
+  right: 15%;
+}
+
+.globe {
+  bottom: 20%;
+  left: 20%;
+}
+
+.pencil {
+  bottom: 15%;
+  right: 10%;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.welcome-container {
+  text-align: center;
+  padding: 20px;
+}
+
+.timer {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.start-button {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.decorative-elements {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+
+.decorative-elements .icon {
+  font-size: 32px;
+  color: #007bff;
+}
